@@ -1,0 +1,17 @@
+{
+  "name": "vibe-social-network",
+  "version": "1.0.0",
+  "description": "Vibe Social Network - Modern social media platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && pip install -r requirements.txt",
+    "install:all": "npm run install:frontend && npm run install:backend",
+    "start": "npm run dev"
+  },
+  "keywords": ["social network", "react", "fastapi", "vibe"],
+  "author": "Vibe Team",
+  "license": "ISC"
+}
